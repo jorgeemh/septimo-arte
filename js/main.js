@@ -68,7 +68,12 @@
         const id = '#' + e.target.id;
         tlItems.forEach(it => it.classList.toggle('on', it.dataset.go === id));
         const active = track.querySelector('.tl-item.on');
-        if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        if (active) {
+          // Centrar el hito SOLO dentro de la barra (scroll horizontal),
+          // sin mover nunca el scroll vertical de la página.
+          const left = active.offsetLeft - (track.clientWidth - active.offsetWidth) / 2;
+          track.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+        }
       }
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
