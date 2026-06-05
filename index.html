@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Nacimiento del Séptimo Arte · Archivo del cine primitivo</title>
+<meta name="description" content="Una cronología interactiva de la historia, la ciencia y la economía detrás de las imágenes en movimiento. Del anhelo del movimiento a la fábrica de mitos de Hollywood.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0907'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23e7c478' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23e7c478'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- ===================== NAV ===================== -->
+<nav class="nav" id="nav">
+  <a href="#top" class="brand"><span class="reel-dot"></span>EL&nbsp;<b>SÉPTIMO</b>&nbsp;ARTE</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menú"><span></span><span></span><span></span></button>
+  <div class="nav-links" id="navLinks">
+    <a href="#bloque-1">I · Precine</a>
+    <a href="#bloque-2">II · Óptica</a>
+    <a href="#bloque-3">III · Patentes</a>
+    <a href="#bloque-4">IV · Lenguaje</a>
+    <a href="#bloque-5">V · Imperio</a>
+    <a href="#bloque-6">VI · Hollywood</a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="beam"></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow anim d1">Archivo · 1826 — 1925</span>
+      <h1 class="anim d2">El Nacimiento<br>del <span class="glow">Séptimo Arte</span></h1>
+      <p class="hero-sub anim d3">De la obsesión por el movimiento a la fábrica de mitos de Hollywood.</p>
+      <p class="hero-intro anim d4">Un viaje a través del tiempo. El cine no nació de golpe en un laboratorio: fue el resultado de siglos de anhelos literarios, limitaciones biológicas, guerras de patentes feroces y la migración desesperada de cineastas rebeldes. Explora los seis bloques cronológicos a tu propio ritmo.</p>
+      <div class="hero-cta anim d5">
+        <a href="#cronologia" class="btn">Explorar la cronología <span class="arr">↓</span></a>
+        <span class="hero-meta"><b>6</b> bobinas · <b>1</b> ilusión</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="moon">
+        <div class="moon-ring"></div>
+        <div class="moon-ring r2"></div>
+        <img src="assets/img/hero-luna.jpg" alt="Le Voyage dans la Lune, de Georges Méliès">
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Desenrolla la película</span><span class="ln"></span></div>
+</header>
+
+<!-- ===================== CRONOLOGÍA ===================== -->
+<section class="timeline" id="cronologia">
+  <div class="head reveal">
+    <span class="eyebrow center">La cronología</span>
+    <h2>Un siglo de luz intermitente</h2>
+  </div>
+  <div class="tl-track" id="tlTrack">
+    <button class="tl-item" data-go="#bloque-2"><span class="tl-dot"></span><span class="tl-year">1799</span><span class="tl-label">La litografía de Senefelder</span></button>
+    <button class="tl-item" data-go="#bloque-2"><span class="tl-dot"></span><span class="tl-year">1826</span><span class="tl-label">Primera fotografía de Niépce</span></button>
+    <button class="tl-item" data-go="#bloque-2"><span class="tl-dot"></span><span class="tl-year">1832</span><span class="tl-label">El fenaquistiscopio de Plateau</span></button>
+    <button class="tl-item" data-go="#bloque-3"><span class="tl-dot"></span><span class="tl-year">1889</span><span class="tl-label">Eastman patenta el celuloide</span></button>
+    <button class="tl-item" data-go="#bloque-1"><span class="tl-dot"></span><span class="tl-year">1895</span><span class="tl-label">El Cinematógrafo Lumière</span></button>
+    <button class="tl-item" data-go="#bloque-4"><span class="tl-dot"></span><span class="tl-year">1896</span><span class="tl-label">Méliès y el «stop trick»</span></button>
+    <button class="tl-item" data-go="#bloque-5"><span class="tl-dot"></span><span class="tl-year">1903</span><span class="tl-label">Asalto y robo a un tren</span></button>
+    <button class="tl-item" data-go="#bloque-5"><span class="tl-dot"></span><span class="tl-year">1908</span><span class="tl-label">El «Trust» de Edison</span></button>
+    <button class="tl-item" data-go="#bloque-6"><span class="tl-dot"></span><span class="tl-year">1909</span><span class="tl-label">La migración a Hollywood</span></button>
+    <button class="tl-item" data-go="#bloque-6"><span class="tl-dot"></span><span class="tl-year">1914</span><span class="tl-label">Cabiria y el colosalismo</span></button>
+    <button class="tl-item" data-go="#bloque-6"><span class="tl-dot"></span><span class="tl-year">1915</span><span class="tl-label">El nacimiento de una nación</span></button>
+    <button class="tl-item" data-go="#bloque-6"><span class="tl-dot"></span><span class="tl-year">1925</span><span class="tl-label">El Star-System global</span></button>
+  </div>
+</section>
+
+<!-- ===================== BLOQUE 1 ===================== -->
+<section class="reel" id="bloque-1">
+  <div class="wrap">
+    <div class="reel-head reveal">
+      <span class="reel-num">I</span>
+      <span class="reel-tag">Bobina Primera · Precine</span>
+      <h2>El Anhelo del Movimiento<span class="sub">El sueño antes de la máquina</span></h2>
+      <p class="reel-lead">Mucho antes de existir la tecnología necesaria, científicos, astrónomos y literatos ya sentían la urgencia de ver el mundo en movimiento.</p>
+    </div>
+
+    <div class="block split reveal">
+      <div class="plate portrait"><div class="frame"><img src="assets/img/sophia-brahe.jpg" alt="Sophia Brahe"></div>
+        <p class="cap"><b>Sophia Brahe</b>Astrónoma del Renacimiento</p></div>
+      <div class="copy">
+        <p><strong>Sophia Brahe</strong> vaticinaba ya en el Renacimiento la necesidad de pisar las estrellas para demostrar sus conclusiones astronómicas. Más tarde, la literatura tomó el relevo: <strong>Julio Verne</strong> imaginó un cohete colosal en <em>De la Tierra a la Luna</em>, un concepto que <strong>Hergé</strong> recuperaría en Tintín con el Profesor Tornasol.</p>
+        <p>Durante los siglos XVII y XVIII, el acceso al arte de nivel estaba centralizado en los núcleos de poder y comercio —como Sevilla o Madrid—, quedando inaccesible para las periferias debido al «ciclo de la moda», donde las élites cambian de cánones estéticos cuando las clases populares los imitan. Ello provocó una profunda frustración con la palabra escrita.</p>
+      </div>
+    </div>
+
+    <div class="block split rev reveal">
+      <div class="plate portrait"><div class="frame"><img src="assets/img/tintin-luna.jpg" alt="Las aventuras de Tintín: objetivo la Luna"></div>
+        <p class="cap"><b>De Verne a Hergé</b>El cohete soñado, de la novela al cómic</p></div>
+      <div class="copy">
+        <h3>La frustración con la palabra escrita</h3>
+        <p>Una generación de pensadores se rebeló contra la quietud de la página, intuyendo un arte que aún no existía:</p>
+        <ul class="works">
+          <li><b>Hipólito Taine</b> defendió la superioridad de la pantomima y el gesto mudo por su universalidad.</li>
+          <li><b>Maria Sibylla Merian</b> se lamentaba de que sus detallados dibujos de insectos carecieran de vida y dinamismo.</li>
+          <li><b>François Fénelon</b> exigía en 1687 imágenes que se detuvieran ante los niños para revolucionar la educación.</li>
+          <li><b>Maurice Barrès y Gérard de Nerval</b> dejaron por escrito su desencanto con las páginas fijas.</li>
+          <li><b>León Tolstói</b> profetizó antes de morir que el arte de su tiempo no tendría nada que ver con el del pasado.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <div class="gallery cols-5">
+        <div class="plate figcard"><div class="frame"><img src="assets/img/taine.jpg" alt="Hipólito Taine"></div><div class="nm">Hipólito Taine</div><div class="rl">La pantomima</div></div>
+        <div class="plate figcard"><div class="frame"><img src="assets/img/merian.jpg" alt="Maria Sibylla Merian"></div><div class="nm">M. S. Merian</div><div class="rl">Dibujos sin vida</div></div>
+        <div class="plate figcard"><div class="frame"><img src="assets/img/fenelon.jpg" alt="François Fénelon"></div><div class="nm">F. Fénelon</div><div class="rl">Imágenes que se detienen</div></div>
+        <div class="plate figcard"><div class="frame"><img src="assets/img/barres.jpg" alt="Maurice Barrès"></div><div class="nm">Barrès &amp; Nerval</div><div class="rl">Desencanto</div></div>
+        <div class="plate figcard"><div class="frame"><img src="assets/img/tolstoi.jpg" alt="León Tolstói"></div><div class="nm">León Tolstói</div><div class="rl">La profecía</div></div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><span class="ix">A</span> La literatura que ya era cine</h3>
+      <p>Los escritores del siglo XIX ya montaban «películas» mentales en sus lectores usando recursos puramente literarios:</p>
+      <div class="split" style="margin-top:1.4rem">
+        <ul class="works">
+          <li><b>Jan Potocki:</b> estructuró historias dentro de historias como un montaje en paralelo.</li>
+          <li><b>Charlotte Brontë:</b> anticipó los encuadres cerrados a través de la intimidad psicológica.</li>
+          <li><b>Honoré de Balzac:</b> describió visiones cósmicas que parecían efectos ópticos analógicos.</li>
+          <li><b>Villiers de L'Isle-Adam:</b> introdujo proyecciones artificiales y robótica.</li>
+          <li><b>Julio Verne:</b> imaginó en un castillo pinturas que cobraban vida mediante trucos de luz.</li>
+        </ul>
+        <div class="minis" style="align-self:center">
+          <div class="plate mini figcard"><div class="frame"><img src="assets/img/bronte.jpg" alt="Charlotte Brontë"></div><div class="rl">C. Brontë</div></div>
+          <div class="plate mini figcard"><div class="frame"><img src="assets/img/balzac.jpg" alt="Honoré de Balzac"></div><div class="rl">H. de Balzac</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><span class="ix">B</span> El hito · 28 de diciembre de 1895</h3>
+      <div class="split">
+        <div class="copy">
+          <p>Los hermanos <strong>Louis y Auguste Lumière</strong> realizaron la primera proyección comercial del <em>Cinematógrafo</em> en París. El programa incluyó piezas fundacionales del documental y la ficción: <em>La salida de los obreros de la fábrica</em>, <em>La llegada del tren</em> y <em>La partida de naipes</em> —esta última inspirada en Cézanne, introdujo un mirón que chivaba las cartas, sembrando el germen de la ficción.</p>
+          <p>Entre el público estaba el mago <strong>Georges Méliès</strong>, quien intentó comprar el aparato. Antoine Lumière, padre de los inventores, se negó pronunciando un terrible vaticinio.</p>
+        </div>
+        <div class="plate wide"><div class="frame"><img src="assets/img/lumiere.jpg" alt="Los hermanos Lumière"></div>
+          <p class="cap"><b>Louis &amp; Auguste Lumière</b>Inventores del Cinematógrafo</p></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">35</div><div class="l">Espectadores</div></div>
+        <div class="stat"><div class="n">35</div><div class="l">Francos recaudados</div></div>
+        <div class="stat"><div class="n">1895</div><div class="l">28 de diciembre · París</div></div>
+      </div>
+      <div class="pull">
+        <q>El invento es solo un desarrollo científico para la medicina; no tiene ningún futuro comercial.</q>
+        <cite>— Antoine Lumière, rechazando vender el aparato a Méliès</cite>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="film-edge"></div>
+
+<!-- ===================== BLOQUE 2 ===================== -->
+<section class="reel" id="bloque-2">
+  <div class="wrap">
+    <div class="reel-head reveal">
+      <span class="reel-num">II</span>
+      <span class="reel-tag">Bobina Segunda · Óptica y Fotografía</span>
+      <h2>La Ciencia de la Ilusión<span class="sub">La gran mentira del movimiento</span></h2>
+      <p class="reel-lead">El cine no existe físicamente: es una ilusión provocada por el sistema biológico humano. El historiador Jean Vivié lo definió como las técnicas para restituir el movimiento registrado fotográficamente mediante una proyección luminosa.</p>
+    </div>
+
+    <div class="block reveal">
+      <h3><span class="ix">A</span> Estroboscopia y persistencia retiniana</h3>
+      <p>El ojo retiene las imágenes una fracción de segundo antes de borrarlas. Al sucederse fotografías fijas a gran velocidad, el cerebro rellena los huecos y percibe un movimiento continuo. A lo largo de la historia, el arte ha abordado el movimiento desde dos enfoques opuestos:</p>
+      <div class="split" style="margin-top:1.2rem">
+        <div class="note"><span class="t">Congelar el instante</span>En 1938, <strong>Harold Edgerton</strong> usó fotografía estroboscópica de alta velocidad en <em>El golfista</em> para captar fases del swing invisibles al ojo humano.</div>
+        <div class="note"><span class="t">Abrazar el borrón</span>Las vanguardias plasmaron la estela del movimiento —la escultura futurista de Boccioni o el cuadro cubista de Duchamp—. Siglos antes (1533), <strong>Hans Holbein el Joven</strong> usó una anamorfosis radical de una calavera en <em>Los Embajadores</em>.</div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><span class="ix">B</span> Los «TikToks» de la era victoriana</h3>
+      <p>Durante el siglo XIX, varios dispositivos mecánicos explotaron la persistencia retiniana con dibujos a mano para entretener a la burguesía.</p>
+      <div class="gallery cols-3" style="margin-top:1.8rem">
+        <div class="plate square"><div class="frame"><img src="assets/img/juguete-optico.jpg" alt="Juguete óptico victoriano"></div>
+          <p class="cap"><b>Disco de Newton · S. XVII</b>Al girar funde los sectores de color, demostrando que la luz blanca contiene todo el espectro. La Peonza Deslumbrante (1760, Abbé Nollet) jugó con el mismo principio.</p></div>
+        <div class="plate square"><div class="frame"><img src="assets/img/estroboscopio.jpg" alt="Disco estroboscópico"></div>
+          <p class="cap"><b>Disco Estroboscópico · 1830</b>S. Ritter von Stampfer lo creó para calibrar vibraciones mecánicas, mostrando cómo la velocidad congela el movimiento.</p></div>
+        <div class="plate square"><div class="frame"><img src="assets/img/fenaquistiscopio.jpg" alt="Fenaquistiscopio de Joseph Plateau"></div>
+          <p class="cap"><b>Fenaquistiscopio · 1832</b>Joseph Plateau: discos giratorios con ranuras que, ante un espejo, lograron la primera síntesis perfecta del movimiento.</p></div>
+        <div class="plate square"><div class="frame"><img src="assets/img/zootropo.jpg" alt="Zoótropo de William Horner"></div>
+          <p class="cap"><b>Zoótropo · 1834</b>William Horner: un tambor cilíndrico con ranuras que permitía, por fin, una visualización colectiva de la animación.</p></div>
+        <div class="plate square"><div class="frame"><img src="assets/img/reynaud-grevin.jpg" alt="Praxinoscopio y Pantomimas Lumineuses"></div>
+          <p class="cap"><b>Praxinoscopio · 1877</b>Émile Reynaud cambió las ranuras del zoótropo por un anillo interior de espejos, suavizando la transición de la luz.</p></div>
+        <div class="plate square"><div class="frame"><img src="assets/img/camara-oscura.jpg" alt="Cámara oscura"></div>
+          <p class="cap"><b>La Cámara Oscura</b>Usada por pintores como Canaletto para calcar paisajes de forma hiperrealista: el origen del registro óptico.</p></div>
+      </div>
+    </div>
+
+    <div class="block split rev reveal">
+      <div class="plate portrait"><div class="frame"><img src="assets/img/camara-oscura.jpg" alt="Primeros experimentos fotoquímicos"></div>
+        <p class="cap"><b>El avance químico</b>Década de 1820 · Nicéphore Niépce</p></div>
+      <div class="copy">
+        <h3>De la cámara oscura a la fotografía en serie</h3>
+        <p>El cine requería sustituir los dibujos por la realidad fotográfica. El avance químico llegó en la década de 1820 con <strong>Nicéphore Niépce</strong>. Obsesionado con la litografía —técnica de impresión en piedra caliza inventada por Senefelder en 1799 que superaba la rigidez de la xilografía—, Niépce buscó un compuesto fotosensible porque no sabía dibujar.</p>
+        <p>En <strong>1826</strong> logró la primera fotografía de la historia tras ocho horas de exposición con betún de Judea sobre peltre. <strong>Louis Daguerre</strong> perfeccionaría el método después con el daguerrotipo, abriendo el camino final hacia el celuloide.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="film-edge"></div>
+
+<!-- ===================== BLOQUE 3 ===================== -->
+<section class="reel" id="bloque-3">
+  <div class="wrap">
+    <div class="reel-head reveal">
+      <span class="reel-num">III</span>
+      <span class="reel-tag">Bobina Tercera · La Industria Temprana</span>
+      <h2>La Guerra de las Patentes<span class="sub">Celuloide, monopolios y operadores itinerantes</span></h2>
+      <p class="reel-lead">El soporte flexible desató una carrera científica internacional, y con ella la primera batalla comercial por el control de las imágenes en movimiento.</p>
+    </div>
+
+    <div class="block split reveal">
+      <div class="plate portrait"><div class="frame"><img src="assets/img/reynaud-grevin.jpg" alt="Pantomimes Lumineuses de Émile Reynaud en el Musée Grévin"></div>
+        <p class="cap"><b>Émile Reynaud</b>Teatro Óptico · Museo Grévin, 1889</p></div>
+      <div class="copy">
+        <h3>El trágico final de un artesano</h3>
+        <p>En 1913, <strong>Émile Reynaud</strong>, inventor del Teatro Óptico (1889), arrojó al río Sena miles de fotogramas dibujados y pintados a mano debido a una fuerte depresión. Aunque había triunfado en el Museo Grévin con sus <em>Pantomimas Luminosas</em>, se consideraba un artesano y rechazó la sugerencia de sustituir sus dibujos por fotografías reales para automatizar el proceso. La tecnología lo acabó superando y gran parte de su legado quedó destruido.</p>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><span class="ix">A</span> El soporte flexible y la carrera internacional</h3>
+      <p>En 1889, <strong>George Eastman</strong> (fundador de Kodak) patentó la película de celuloide transparente, ligera y resistente, dejando obsoleto a Reynaud y desatando una carrera por todo el planeta.</p>
+      <div class="split" style="margin-top:1.6rem">
+        <div class="plate wide"><div class="frame"><img src="assets/img/kinetoscopio-frames.jpg" alt="Tira de fotogramas de los primeros aparatos"></div>
+          <p class="cap"><b>Alemania · Los Skladanowsky</b>El Bioscopio proyectó en Berlín en el verano de 1895, antes que los Lumière. Pero su sistema de dos tiras alternas limitaba las piezas a 10 segundos: un callejón sin salida.</p></div>
+        <div class="plate wide"><div class="frame"><img src="assets/img/proyector.jpg" alt="Proyector primitivo"></div>
+          <p class="cap"><b>EE. UU. · Thomas Edison</b>Perforó los bordes del celuloide para arrastrarlo con un engranaje. Hacia 1895 lanzó el Kinetoscopio, pero rechazó la proyección colectiva: prefería que cada cliente pagara por mirar a través de una ranura.</p></div>
+      </div>
+    </div>
+
+    <div class="block split rev reveal">
+      <div class="plate wide"><div class="frame"><img src="assets/img/taller.jpg" alt="Taller de un pionero del cine"></div>
+        <p class="cap"><b>El aparato tres en uno</b>Cámara, copiadora y proyector</p></div>
+      <div class="copy">
+        <h3>Los Lumière y la conquista global</h3>
+        <p>Los hermanos Lumière rompieron el monopolio de Edison con el Cinematógrafo. Inspirados en el mecanismo de las máquinas de coser y el Telar Jacquard, diseñaron un sistema de <strong>garras intermitentes</strong> para avanzar la película con suavidad. Su gran acierto fue crear un aparato tres en uno: cámara, copiadora de negativos y proyector.</p>
+        <p>Para expandirse crearon una red de operadores itinerantes. <strong>Félix Mesguich</strong> viajó a Rusia para grabar la coronación del Zar Nicolás II y causó un escándalo al filmar a «La Bella Otero». En julio de 1896 llegó a Nueva York, donde el impacto fue tal que las empresas locales plagiaron el mecanismo en pocas semanas.</p>
+        <div class="note"><span class="t">Contraataque</span>Edison reaccionó comprando los derechos del proyector de <strong>Thomas Armat</strong> y comercializándolo como el <em>Vitascopio</em>.</div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="film-edge"></div>
+
+<!-- ===================== BLOQUE 4 ===================== -->
+<section class="reel" id="bloque-4">
+  <div class="wrap">
+    <div class="reel-head reveal">
+      <span class="reel-num">IV</span>
+      <span class="reel-tag">Bobina Cuarta · Lenguaje y Montaje</span>
+      <h2>Los Inventores de la Magia<span class="sub">Cuando el cine aprendió a contar</span></h2>
+      <p class="reel-lead">El truco del corte, el plano-contraplano y el montaje narrativo convirtieron una curiosidad científica en un lenguaje capaz de mentir, asustar y emocionar.</p>
+    </div>
+
+    <div class="block split reveal">
+      <div class="plate portrait"><div class="frame"><img src="assets/img/affaire-dreyfus.jpg" alt="L'Affaire Dreyfus, de Georges Méliès"></div>
+        <p class="cap"><b>Georges Méliès</b>L'Affaire Dreyfus · drama político</p></div>
+      <div class="copy">
+        <h3>Georges Méliès y el truco del corte</h3>
+        <p>En el otoño de 1896, la cámara de <strong>Georges Méliès</strong> se atascó mientras grababa en París. Al reanudar la grabación y revelar el material, descubrió que los objetos y peatones se transformaban o desaparecían instantáneamente: había nacido el <em>stop trick</em>.</p>
+        <p>Modificó un proyector de Robert W. Paul para construir su propia cámara y levantó en Montreuil el <strong>primer estudio de cine</strong>: una estructura de cristal con poleas y trampillas teatrales donde usaba acuarelas como los primeros storyboards.</p>
+        <p>Entre 1896 y 1913 rodó más de <strong>500 películas</strong>. Para controlar el contraste en blanco y negro, llegaba a pintar los decorados en gamas de grises.</p>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <div class="stats">
+        <div class="stat"><div class="n">+500</div><div class="l">Películas de Méliès</div></div>
+        <div class="stat"><div class="n">1896</div><div class="l">El primer estudio de cristal</div></div>
+        <div class="stat"><div class="n">1.º</div><div class="l">Plano-contraplano · G. A. Smith</div></div>
+      </div>
+      <h3 style="margin-top:1rem"><span class="ix">A</span> El montaje narrativo · la Escuela de Brighton</h3>
+      <p>Mientras <strong>William Friese-Greene</strong> fue el pionero técnico británico —pese a terminar en prisión por deudas—, fotógrafos como George Albert Smith y James Williamson descubrieron el montaje narrativo, apoyados por las cámaras de Robert W. Paul.</p>
+      <div class="split" style="margin-top:1.4rem;align-items:start">
+        <ul class="works">
+          <li><b>George Albert Smith:</b> en <em>La lupa de la abuela</em> rompió el plano general intercalando planos detalle de lo que veía un niño, inventando el plano-contraplano. También patentó el color Kinemacolor.</li>
+          <li><b>James Williamson:</b> en <em>Ataque a una misión china</em> cambió de escenario para mostrar de forma simultánea la agresión y la llegada de los rescatadores. En <em>El gran trago</em> un hombre se acerca hasta simular tragarse el objetivo.</li>
+          <li><b>Expansión del lenguaje:</b> creció con las persecuciones de coches de Alfred Collins en <em>Boda motorizada</em> y las intrigas de Frank Mottershaw en <em>La vida de Carlos Paz</em>.</li>
+        </ul>
+        <div class="plate wide"><div class="frame"><img src="assets/img/brighton-escena.jpg" alt="Escena de la Escuela de Brighton"></div>
+          <p class="cap"><b>La Escuela de Brighton</b>El montaje como herramienta dramática</p></div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><span class="ix">B</span> Los pioneros en España</h3>
+      <div class="split">
+        <div class="copy">
+          <p><strong>Eduardo Jimeno</strong> grabó <em>Salida de misa de doce del Pilar de Zaragoza</em>, estableciendo los cimientos del registro documental en España.</p>
+          <p><strong>Fructuoso Gelabert</strong> dirigió <em>Riña en un café</em>, considerada la primera película de ficción española, rodada en una casa de campo recurriendo a sus amigos y familiares como actores.</p>
+        </div>
+        <div class="minis">
+          <div class="plate mini figcard"><div class="frame"><img src="assets/img/pionero.jpg" alt="Eduardo Jimeno"></div><div class="rl">E. Jimeno</div></div>
+          <div class="plate mini figcard"><div class="frame"><img src="assets/img/gelabert.jpg" alt="Fructuoso Gelabert"></div><div class="rl">F. Gelabert</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="film-edge"></div>
+
+<!-- ===================== BLOQUE 5 ===================== -->
+<section class="reel" id="bloque-5">
+  <div class="wrap">
+    <div class="reel-head reveal">
+      <span class="reel-num">V</span>
+      <span class="reel-tag">Bobina Quinta · La Ley del Revólver</span>
+      <h2>El Primer Imperio del Cine<span class="sub">Pathé, Gaumont y los Nickel-Odeons</span></h2>
+      <p class="reel-lead">Hacia 1914, la francesa Pathé Frères producía casi el 80&nbsp;% del material cinematográfico del mundo. El cine ya era una industria global —y, en Nueva York, una guerra a tiros.</p>
+    </div>
+
+    <div class="block split reveal">
+      <div class="plate wide"><div class="frame"><img src="assets/img/pathe-edificio.jpg" alt="El imperio Pathé"></div>
+        <p class="cap"><b>Pathé Frères</b>El 80&nbsp;% del cine mundial hacia 1914</p></div>
+      <div class="copy">
+        <h3>El imperio Pathé</h3>
+        <p>Su fundador, <strong>Charles Pathé</strong>, comenzó vendiendo fonógrafos portátiles y luego construyó grandes plantas industriales para fabricar películas masivamente. Crearon los primeros noticiarios globales (<em>Pathé Journal</em> y <em>Pathé News</em>) y democratizaron el cine familiar en 1925 con la línea doméstica <em>Pathé Baby</em>. Su gran estrella en pantalla fue <strong>Max Linder</strong>.</p>
+      </div>
+    </div>
+
+    <div class="block split rev reveal">
+      <div class="plate portrait"><div class="frame"><img src="assets/img/zecca.jpg" alt="Ferdinand Zecca"></div>
+        <p class="cap"><b>Ferdinand Zecca</b>El cerebro creativo de Pathé</p></div>
+      <div class="copy">
+        <p><strong>Ferdinand Zecca</strong> fue el cerebro creativo de Pathé, fusionando los trucos de Méliès con el montaje de la Escuela de Brighton aplicados al drama social.</p>
+        <ul class="works">
+          <li><em>El mudo melómano</em> — sincronización con fonógrafo.</li>
+          <li><em>Historia de un crimen</em> — origen del cine policíaco moderno.</li>
+          <li><em>Las víctimas del alcohol</em> e <em>Idilio en un túnel</em>.</li>
+          <li><em>Vida, pasión y muerte de nuestro Señor Jesucristo</em> — coloreada a mano, con trucajes del español <strong>Segundo de Chomón</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="block split reveal">
+      <div class="plate portrait"><div class="frame"><img src="assets/img/charles-pathe.jpg" alt="León Gaumont y Alice Guy-Blaché"></div>
+        <p class="cap"><b>Gaumont</b>El único rival europeo de Pathé</p></div>
+      <div class="copy">
+        <h3>La revolución Gaumont</h3>
+        <p>Su único rival europeo fue <strong>León Gaumont</strong>. Su secretaria, <strong>Alice Guy-Blaché</strong>, se convirtió en la primera mujer en dirigir cine narrativo con obras como <em>Desventuras de una cabeza de ternera</em>. Bajo la dirección de Louis Feuillade, Gaumont se hizo multinacional e inauguró el lujoso Palacio Ópera Gaumont en París.</p>
+        <div class="note"><span class="t">Cinéorama · 1900</span>En la Exposición Universal de París se presentó el Cinéorama: 10 proyectores para una imagen de 360°. Las estrictas normas tras el incendio del Bazar de la Caridad (1897) cancelaron la atracción, pero sobrevivió el formato de pantallas gigantes.</div>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><span class="ix">A</span> El contragolpe americano y los Nickel-Odeons</h3>
+      <p>Frente al estudio <em>Black Maria</em> de Edison surgieron competidores como la <strong>Biograph Company</strong> (con su Mutoscopio) y la <strong>Vitagraph</strong>, que llevaron el cine a salas colectivas llamadas <em>Nickel-Odeons</em>, cuyo precio de entrada era de cinco centavos.</p>
+      <p><strong>Edwin S. Porter</strong>, que trabajó para la Vitagraph, revolucionó el cine estadounidense:</p>
+      <ul class="works">
+        <li><b>Asalto y robo a un tren (1903):</b> nacimiento del Western, que unió exteriores reales con un plano icónico de un forajido disparando a la cámara.</li>
+        <li><b>La cabaña del Tío Tom (1903):</b> primera gran adaptación de la novela antiesclavista.</li>
+        <li><b>El exconvicto y El cleptómano (1906):</b> dramas de fuerte crítica social con ingeniosos decorados de cartón.</li>
+      </ul>
+      <p>En paralelo, en Australia, <strong>Charles Tait</strong> rodaba en exteriores <em>La historia de Kelly Gang</em> (1906).</p>
+    </div>
+
+    <div class="block split rev reveal">
+      <div class="plate portrait"><div class="frame"><img src="assets/img/edison-trust.jpg" alt="Anuncio del Trust de Edison: We Have Won"></div>
+        <p class="cap"><b>«We Have Won»</b>Motion Picture Patents Company, 1908</p></div>
+      <div class="copy">
+        <h3>El «Trust» de Edison</h3>
+        <p>En 1908, <strong>Thomas Edison</strong> unió a sus rivales bajo un mismo consorcio: la <em>Motion Picture Patents Company</em>, conocida como «El Trust». Con este movimiento impuso un monopolio absoluto en Nueva York: obligaba a productores y exhibidores a usar exclusivamente sus cámaras y a pagar un canon.</p>
+        <div class="note"><span class="t">La ley del revólver</span>Contra quienes se negaban, el Trust recurría al boicot, los embargos… o directamente la violencia.</div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="film-edge"></div>
+
+<!-- ===================== BLOQUE 6 ===================== -->
+<section class="reel" id="bloque-6">
+  <div class="wrap">
+    <div class="reel-head reveal">
+      <span class="reel-num">VI</span>
+      <span class="reel-tag">Bobina Sexta · El Star-System</span>
+      <h2>El Nacimiento de Hollywood<span class="sub">La gran migración hacia el sol</span></h2>
+      <p class="reel-lead">Para huir del invierno de Nueva York y del férreo control del Trust, los cineastas rebeldes encontraron en California luz, paisajes y una frontera donde esconder sus negativos.</p>
+    </div>
+
+    <div class="block split reveal">
+      <div class="plate wide"><div class="frame"><img src="assets/img/hollywood.jpg" alt="El letrero de Hollywood"></div>
+        <p class="cap"><b>Hollywood · 1909</b>Luz natural todo el año</p></div>
+      <div class="copy">
+        <p>Para escapar del duro clima invernal de Nueva York y del estricto control legal del Trust de Edison, directores como <strong>Francis Boggs</strong> se trasladaron en 1909 a <strong>Hollywood</strong> (Los Ángeles). La ubicación ofrecía luz natural todo el año, variedad de paisajes y una ventaja estratégica: la cercanía con la frontera de México, que permitía cruzarla para poner a salvo los negativos ante posibles órdenes judiciales.</p>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><span class="ix">A</span> La escala europea · Film d'Art, Serial y Colosalismo</h3>
+      <p>Europa transformó el cine en alta cultura para atraer a la burguesía mediante diversas corrientes.</p>
+      <div class="split" style="margin-top:1.4rem;align-items:start">
+        <div class="copy">
+          <p><strong>El Film d'Art (Francia):</strong> fundado por los Hermanos Laffitte, adaptó obras clásicas con actores teatrales como <strong>Sarah Bernhardt</strong>. Fue un éxito comercial pero un retroceso estético al volver a la cámara fija. Inspiró a Adolph Zukor para fundar la Famous Players.</p>
+          <p><strong>El Serial:</strong> producciones por capítulos semanales basadas en folletines. En Francia destacó <strong>Louis Feuillade</strong> (<em>Fantomas</em>, <em>Les Vampires</em>); en EE. UU. <strong>Pearl White</strong> se hizo icono de acción con <em>Las peripecias de Pauline</em>. Llegó a España con <em>Los Misterios de Barcelona</em> y a Alemania con <em>Homunculus</em>.</p>
+          <p><strong>El Colosalismo Italiano:</strong> apostó por la monumentalidad histórica y el peplum (<em>Quo Vadis?</em>, <em>La presa di Roma</em>) con miles de extras. La cumbre fue <em>Cabiria</em> (1914), con intertítulos de D'Annunzio y los innovadores movimientos de cámara de Segundo de Chomón.</p>
+          <p><strong>La Escuela Danesa:</strong> con Ole Olsen (Nordisk Films) y la estrella <strong>Asta Nielsen</strong>. Años después, Benjamin Christensen dirigió <em>Häxan</em> (1922), obra maestra de estética documental que criticaba la persecución de la Iglesia.</p>
+        </div>
+        <div class="plate portrait"><div class="frame"><img src="assets/img/film-dart.jpg" alt="Le Film d'Art"></div>
+          <p class="cap"><b>Le Film d'Art</b>El teatro clásico llega a la pantalla</p></div>
+      </div>
+    </div>
+
+    <div class="block split rev reveal">
+      <div class="plate portrait"><div class="frame"><img src="assets/img/edison.jpg" alt="Los grandes estudios de California"></div>
+        <p class="cap"><b>El Studio System</b>Paramount, Metro, Fox, Universal</p></div>
+      <div class="copy">
+        <h3>Las Mayors y la gramática de Griffith</h3>
+        <p>Tras la disolución judicial del Trust, los productores fundaron los grandes estudios en California. <strong>Adolph Zukor</strong> creó Paramount e impuso el «sistema de bloques»; Marcus Loew fundó Metro Pictures, William Fox la Fox Film Corporation y Karl Laemmle asentó Universal Studios.</p>
+        <p><strong>David Wark Griffith</strong> fijó la gramática clásica del cine junto a su director de fotografía Billy Blitzer (inventor de los contraluces y las aperturas en iris). Experimentó con el flashback, el montaje alterno y el primer plano psicológico.</p>
+        <div class="note"><span class="t">Brillantez y vergüenza</span>En 1915 dirigió <em>El nacimiento de una nación</em>, prodigiosa en lo técnico pero lastrada por su racismo hacia el Ku Klux Klan. Para resarcirse invirtió su fortuna en <em>Intolerancia</em> (1916), un monumental fracaso que hundió a la Triangle y le obligó a fundar, con Chaplin, Pickford y Fairbanks, la independiente United Artists.</p>
+        <p>En paralelo, <strong>Thomas Harper Ince</strong> estandarizó la producción de Westerns junto al actor William S. Hart, asentando el modelo americano de arquetipos claros y final feliz.</p>
+      </div>
+    </div>
+
+    <div class="block reveal">
+      <h3><span class="ix">B</span> El Star-System · la fábrica de iconos</h3>
+      <p>Los productores descubrieron que las actrices y actores vendían entradas. Así nació el culto a la estrella, el primer panteón de mitos modernos.</p>
+      <div class="gallery cols-3" style="margin-top:1.8rem">
+        <div class="plate portrait"><div class="frame"><img src="assets/img/mary-pickford.jpg" alt="Mary Pickford"></div>
+          <p class="cap"><b>Mary Pickford</b>La primera estrella global. Triunfó con papeles infantiles; su carrera cayó al intentar papeles maduros.</p></div>
+        <div class="plate portrait"><div class="frame"><img src="assets/img/femme-fatale.jpg" alt="Las femme fatales del cine mudo"></div>
+          <p class="cap"><b>Las femme fatales</b>Pola Negri, Theda Bara o Mae West. El corte de pelo de Louise Brooks inspiró el cómic Valentina.</p></div>
+        <div class="plate portrait"><div class="frame"><img src="assets/img/william-hart.jpg" alt="William S. Hart, héroe del Western"></div>
+          <p class="cap"><b>El galán y el Western</b>Douglas Fairbanks dominó la aventura; Chaplin elevó la comedia a crítica social; Valentino fue el Latin Lover original.</p></div>
+      </div>
+      <p style="margin-top:1.6rem">Se sumaron <strong>Gloria Swanson</strong>, <strong>Clara Bow</strong> o <strong>Louise Brooks</strong>; en la comedia brillaron Marie Dressler y Ethel Barrymore en <em>Cena a las ocho</em> de George Cukor —quien luego sería despedido de <em>Lo que el viento se llevó</em> por Clark Gable—. Entre los iconos latinos descollaron <strong>Dolores del Río</strong>, <strong>Lupe Vélez</strong> y Katy Jurado; tras la muerte de Valentino, el mexicano <strong>Ramón Novarro</strong> tomó el testigo en el <em>Ben-Hur</em> de 1925.</p>
+    </div>
+  </div>
+</section>
+<div class="film-edge"></div>
+
+<!-- ===================== GLOSARIO ===================== -->
+<section class="glossary" id="glosario">
+  <div class="wrap">
+    <div class="head reveal" style="text-align:center">
+      <span class="eyebrow center">Notas del archivo</span>
+      <h2 style="font-size:clamp(1.8rem,3.5vw,2.7rem);margin-top:.8rem">Glosario técnico</h2>
+    </div>
+    <dl class="gloss-grid">
+      <div class="gloss reveal"><span class="pin">óptica</span><dt>Anamorfosis</dt><dd>Deformación reversible de una imagen mediante un procedimiento óptico, como un espejo o un ángulo extremo.</dd></div>
+      <div class="gloss reveal" data-d="1"><span class="pin">física</span><dt>Estroboscopia</dt><dd>Fenómeno que permite ver un objeto que gira o se mueve de forma intermitente como si estuviera parado o se moviera lentamente.</dd></div>
+      <div class="gloss reveal" data-d="2"><span class="pin">biología</span><dt>Persistencia retiniana</dt><dd>Limitación del ojo humano que retiene las imágenes en la retina una fracción de segundo antes de borrarlas: la base biológica del cine.</dd></div>
+      <div class="gloss reveal"><span class="pin">aparato</span><dt>Kinetoscopio</dt><dd>Dispositivo primitivo de Edison para la visión individual de bandas de imágenes continuas a través de una ranura.</dd></div>
+      <div class="gloss reveal" data-d="1"><span class="pin">juguete</span><dt>Fenaquistiscopio</dt><dd>Primer juguete óptico que logró simular el movimiento continuo mediante un disco giratorio con ranuras mirado frente a un espejo.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ===================== CIERRE ===================== -->
+<section class="closing">
+  <div class="wrap reveal">
+    <q>El cine evolucionó desde un error de percepción retiniana hasta convertirse en un reflejo inmortal de la humanidad.</q>
+    <div class="mark">FIN</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>El Séptimo Arte · Archivo del cine primitivo</span>
+    <span>Del suspense de Hitchcock a la poética de Malick · <b>1826 — 1925</b></span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
